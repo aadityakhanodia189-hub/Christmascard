@@ -1,0 +1,8 @@
+{
+  "name": "Noel Press",
+  "description": "Design, customize, download, and share bespoke Christmas webpage cards with personalized holiday wishes, photos, templates, themes, and festive stickers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
